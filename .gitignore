@@ -1,0 +1,20 @@
+# Pasta para arquivos do jogo
+gamefiles/
+
+# Pasta para saves e dados persistentes
+data/
+
+# Logs do Docker
+*.log
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Backups
+*.bak
+*.backup
